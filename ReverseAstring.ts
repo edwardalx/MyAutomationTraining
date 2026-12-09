@@ -20,3 +20,5 @@ c.forEach((char) => {
 })
 console.log(result)
 
+export {}
+
